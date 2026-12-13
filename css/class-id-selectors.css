@@ -16,3 +16,23 @@
     background-color: rgb(22,245,41);
     font-weight:bold;
 }
+.button,
+.button2{
+    font: Helvetica;
+    font-size: 28px;
+}
+.button{
+    background-color: #000 ;
+    color: #FFF;
+}
+.button2{
+    background-color: #FFF01F ;
+    color: #000;
+}
+.avatar.proportioned{
+    width: 300px;
+}
+.avatar.distorted{
+    width: 200px;
+    height:400px;
+}
