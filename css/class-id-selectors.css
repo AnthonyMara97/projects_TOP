@@ -36,3 +36,13 @@
     width: 200px;
     height:400px;
 }
+.exercise{
+    font: Verdana;
+}
+.exercise#styled{
+    background-color: #FFF01F ;
+    color: #FF003F;
+}
+.exercise#unstyled{
+    color: #4984B8; 
+}
